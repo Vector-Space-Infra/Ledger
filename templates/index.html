@@ -2,8 +2,10 @@
 {% block title %}Data Center Market Forecast Ledger{% endblock %}
 {% block nav_current %}page{% endblock %}
 {% block content %}
+<header class="ledger-head">
 <h1 class="ledger-title">Calls<span class="visually-hidden">:</span><span class="ledger-kicker">Data center market forecasts</span></h1>
 <p class="ledger-lead">A public, dated, scored record of our forecasts about the data center market. Every call is frozen in a public repository on the day it is made, with a resolution rule named in advance. <a class="ledger-link" href="/ledger/method/">How it works.</a></p>
+</header>
 
 <div class="headline" role="group" aria-label="Headline numbers">
   <div class="headline-item"><span class="headline-num"><span class="count">{{ scores.calls_made }}</span></span><span class="headline-label">Calls made</span></div>
