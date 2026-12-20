@@ -11,6 +11,8 @@
 }
 
 .ledger { max-width: var(--container); margin: 0 auto; padding: var(--space-2xl) var(--gutter) var(--space-3xl) }
+/* Single-call and prose pages read in one centred measure, as the notes do, so no half of the page sits empty */
+.ledger:has(.ledger-title--call), .ledger:has(.ledger-prose) { max-width: calc(56rem + 2 * var(--gutter)) }
 /* Raw URLs (archive links in outcomes and updates) break rather than push the page sideways on phones */
 .ledger a { overflow-wrap: anywhere }
 .ledger-mono { font-family: var(--font-outlier); font-size: 13px; letter-spacing: .02em; white-space: nowrap }
