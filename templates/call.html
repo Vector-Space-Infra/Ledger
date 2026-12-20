@@ -11,7 +11,7 @@
 {% endblock %}
 {% block path %}/ledger/{{ call.id }}/{% endblock %}
 {% block content %}
-<p class="ledger-crumbs"><a class="hv-slate" href="/ledger/">← Calls</a> <span class="ledger-mono">{{ call.id }}</span></p>
+<p class="ledger-crumbs"><a class="hv-slate" href="/ledger/">Calls</a> <span class="ledger-mono">{{ call.id }}</span></p>
 <h1 class="ledger-title ledger-title--call">{{ call.title }}</h1>
 {% if call.superseded_by %}
 <p class="ledger-notice">Superseded by {% for s in call.superseded_by %}<a class="ledger-link" href="/ledger/{{ s }}/">{{ s }}</a>{% if not loop.last %}, {% endif %}{% endfor %}. This entry still resolves on its own terms.</p>
