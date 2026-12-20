@@ -28,7 +28,7 @@
 .ledger-title--call { margin-top: var(--space-md); font-size: clamp(26px, 3.6vw, 40px); line-height: 1.02; max-width: 28ch }
 .ledger-lead { margin-top: var(--space-md); max-width: 64ch; font-size: 17px; line-height: 1.55 }
 .ledger-label { font-family: var(--font-outlier); font-size: 14px; font-weight: 400; color: var(--slate); text-transform: none; letter-spacing: 0; font-stretch: 100%; font-variation-settings: normal }
-.ledger-notice { margin-top: var(--space-md); max-width: 72ch; padding: var(--space-sm) var(--space-md); background: var(--paper); border-left: 3px solid var(--ledger-warn); font-size: 15px; line-height: 1.5 }
+.ledger-notice { margin-top: var(--space-md); max-width: 72ch; padding: var(--space-sm) var(--space-md); background: var(--paper); border: 1px solid var(--ledger-warn); font-size: 15px; line-height: 1.5 }
 .ledger-supersedes { margin-top: var(--space-sm); font-size: 15px; color: var(--slate) }
 
 /* Headline numbers */
@@ -37,7 +37,7 @@
 .headline--three { grid-template-columns: repeat(3, minmax(0, 1fr)) }
 .headline-item { display: flex; flex-direction: column; gap: var(--space-xs); padding: var(--space-md) var(--space-md) var(--space-md) 0 }
 .headline-item + .headline-item { padding-left: var(--space-md); border-left: 1px solid var(--grid) }
-.headline-num { font-family: var(--font-outlier); font-size: clamp(28px, 3.4vw, 40px); line-height: 1.05; color: var(--ink) }
+.headline-num { font-variant-numeric: tabular-nums; font-family: var(--font-outlier); font-size: clamp(28px, 3.4vw, 40px); line-height: 1.05; color: var(--ink) }
 .headline-label { font-family: var(--font-outlier); font-size: 14px; color: var(--slate) }
 .headline-n { font-family: var(--font-outlier); font-size: 14px; color: var(--slate) }
 
