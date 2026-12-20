@@ -99,12 +99,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <header class="site-header">
     <div class="site-header-inner">
       <a class="brand" href="/" aria-label="VectorSpace Infrastructure, home">
-        <svg viewBox="0 0 6 6" width="28" height="28" aria-hidden="true"><rect width="6" height="6" fill="#D8D2C0"></rect><path d="M6 0 V6 H0 Z" fill="#000000"></path><rect x="2.5" y="2.5" width="1" height="1" fill="#F7F4EC"></rect></svg>
+        <svg viewBox="0 0 6 6" width="28" height="28" aria-hidden="true"><rect width="6" height="6" style="fill:var(--color-paper-3)"></rect><path d="M6 0 V6 H0 Z" style="fill:var(--color-ink)"></path><rect x="2.5" y="2.5" width="1" height="1" style="fill:var(--color-paper)"></rect></svg>
         <span class="brand-word">VECTOR<span>SPACE</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Primary">
-        <a class="nav-item nav-link" href="/">Home</a><a class="nav-item nav-link" href="/services/">Services</a><a class="nav-item nav-link" href="/approach/">Approach</a><a class="nav-item nav-link" href="/work/">Work</a><a class="nav-item is-current" href="/ledger/" aria-current="{% block nav_current %}true{% endblock %}"><span class="nav-dot" aria-hidden="true"></span>Calls</a><a class="nav-item nav-link" href="/about/">About</a><a class="nav-item nav-cta" href="/contact/">Contact</a>
+        <a class="nav-item nav-link" href="/">Home</a><a class="nav-item nav-link" href="/services/">Services</a><a class="nav-item nav-link" href="/approach/">Approach</a><a class="nav-item nav-link" href="/work/">Work</a><a class="nav-item nav-link is-current" href="/ledger/" aria-current="{% block nav_current %}true{% endblock %}">Calls</a><a class="nav-item nav-link" href="/about/">About</a><a class="nav-item nav-cta" href="/contact/">Contact</a>
       </nav>
     </div>
   </header>
@@ -121,44 +121,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </p>
     </div>
   </main>
-  <footer style="background:#000000;color:#F7F4EC">
-    <div style="max-width:1180px;margin:0 auto;padding:clamp(40px,5vw,64px) 20px 28px">
-      <div style="display:flex;flex-wrap:wrap;gap:clamp(28px,5vw,64px)">
-        <div style="flex:1 1 300px;min-width:250px">
-          <a class="footer-brand" href="/" aria-label="VectorSpace Infrastructure, home" style="display:flex;align-items:flex-start;gap:16px">
-            <svg viewBox="0 0 6 6" width="46" height="46" aria-hidden="true" style="display:block;flex:0 0 auto"><rect width="6" height="6" fill="#5C5A52"></rect><path d="M6 0 V6 H0 Z" fill="#F7F4EC"></path><rect x="2.5" y="2.5" width="1" height="1" fill="#000000"></rect></svg>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="footer-brand" href="/" aria-label="VectorSpace Infrastructure, home">
+            <svg viewBox="0 0 6 6" width="56" height="56" aria-hidden="true"><rect width="6" height="6" style="fill:var(--color-ink-2)"></rect><path d="M6 0 V6 H0 Z" style="fill:var(--color-on-band)"></path><rect x="2.5" y="2.5" width="1" height="1" style="fill:var(--color-band)"></rect></svg>
             <span>
-              <span style="display:block;font-family:Archivo,sans-serif;font-variation-settings:'wdth' 125;font-weight:900;font-size:22px;line-height:0.98;letter-spacing:-0.01em;text-transform:uppercase;color:#F7F4EC">Vector<span style="display:block;color:#D8D2C0">Space</span></span>
-              <span class="lockup-sub" style="display:block;margin-top:7px;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.34em;text-transform:uppercase;color:#D8D2C0">Infrastructure</span>
+              <span class="footer-word">Vector<span>Space</span></span>
+              <span class="wordmark-sub">Infrastructure</span>
             </span>
           </a>
-          <p style="margin-top:22px;font-size:15px;line-height:1.55;max-width:38ch;color:#F7F4EC">Independent diligence for power-constrained compute. Cash fees only.</p>
+          <p class="footer-tag">Independent diligence for power-constrained compute. Cash fees only.</p>
         </div>
-        <div style="flex:0 1 180px;min-width:150px">
-          <p style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:#D8D2C0">Pages</p>
-          <ul style="margin-top:16px;display:grid;gap:11px;font-family:'Space Mono',monospace;font-size:13px">
-            <li><a class="footer-link hv-grid" href="/" style="color:#F7F4EC">Home</a></li>
-            <li><a class="footer-link hv-grid" href="/services/" style="color:#F7F4EC">Services</a></li>
-            <li><a class="footer-link hv-grid" href="/approach/" style="color:#F7F4EC">Approach</a></li>
-            <li><a class="footer-link hv-grid" href="/work/" style="color:#F7F4EC">Work</a></li>
-            <li><a class="footer-link hv-grid" href="/ledger/" style="color:#F7F4EC">Calls</a></li><li><a class="footer-link hv-grid" href="/notes/" style="color:#F7F4EC">Notes</a></li>
-            <li><a class="footer-link hv-grid" href="/about/" style="color:#F7F4EC">About</a></li>
-            <li><a class="footer-link hv-grid" href="/contact/" style="color:#F7F4EC">Contact</a></li>
-            
+        <nav class="footer-col" aria-labelledby="footer-pages">
+          <h2 id="footer-pages">Pages</h2>
+          <ul>
+            <li><a class="footer-link" href="/">Home</a></li>
+            <li><a class="footer-link" href="/services/">Services</a></li>
+            <li><a class="footer-link" href="/approach/">Approach</a></li>
+            <li><a class="footer-link" href="/work/">Work</a></li>
+            <li><a class="footer-link" href="/ledger/">Calls</a></li>
+            <li><a class="footer-link" href="/notes/">Notes</a></li>
+            <li><a class="footer-link" href="/about/">About</a></li>
+            <li><a class="footer-link" href="/contact/">Contact</a></li>
           </ul>
-        </div>
-        <div style="flex:0 1 260px;min-width:200px">
-          <p style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:#D8D2C0">Contact</p>
-          <ul style="margin-top:16px;display:grid;gap:11px;font-family:'Space Mono',monospace;font-size:13px">
-            <li style="overflow-wrap:anywhere"><a class="footer-link hv-grid" href="mailto:advisory@vectorspaceinfra.com" style="color:#F7F4EC">advisory@vectorspaceinfra.com</a></li>
-            <li style="color:#D8D2C0">Reply within two business days</li>
-            <li><a class="footer-link hv-grid" href="/contact/" style="color:#D8D2C0">Scoping call, 30 minutes, no fee</a></li>
+        </nav>
+        <div class="footer-col">
+          <h2>Contact</h2>
+          <ul>
+            <li><a class="footer-link" href="mailto:advisory@vectorspaceinfra.com">advisory@vectorspaceinfra.com</a></li>
+            <li>Reply within two business days</li>
+            <li><a class="footer-link" href="/contact/">Scoping call, 30 minutes, no fee</a></li>
           </ul>
         </div>
       </div>
-      <div style="margin-top:clamp(32px,4vw,52px);padding-top:18px;border-top:1px solid #5C5A52;display:flex;flex-wrap:wrap;gap:8px 28px;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:0.1em;color:#D8D2C0">
-        <span>© {{ today[:4] }} VectorSpace Infrastructure, operating under the registered company AI Vector Studios LLC</span>
-        <span>No success fees · no brokerage · no build work</span>
+      <div class="footer-legal">
+        <p>© {{ today[:4] }} VectorSpace Infrastructure, operating under the registered company AI Vector Studios LLC</p>
+        <ul aria-label="Terms of every engagement">
+          <li>No success fees</li>
+          <li>no brokerage</li>
+          <li>no build work</li>
+        </ul>
       </div>
     </div>
   </footer>
@@ -198,7 +202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
    open. Written to handle several headers on one page, which is what the
    click-through preview builds. */
 (function () {
-  var mq = window.matchMedia('(max-width: 760px)');
+  var mq = window.matchMedia('(max-width: 48rem)');
   var toggles = [].slice.call(document.querySelectorAll('.nav-toggle'));
   if (!toggles.length) return;
 
@@ -247,6 +251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   sync();
 })();
 </script>
+<script src="/assets/js/site.js" defer></script>
 <script src="/ledger/ledger.js" defer></script>
 </body>
 </html>
